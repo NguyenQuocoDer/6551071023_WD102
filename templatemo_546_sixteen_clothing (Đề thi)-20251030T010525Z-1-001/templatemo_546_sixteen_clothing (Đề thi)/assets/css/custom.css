@@ -1,0 +1,178 @@
+
+
+/*about.html*/
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+  padding: 40px;
+}
+
+h2 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #d33;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+
+.team {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.team-list {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 30px;
+  transition: opacity 0.5s ease;
+}
+
+.member {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 280px;
+  padding-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.member:hover {
+  transform: translateY(-5px);
+}
+
+.member img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.member h3 {
+  font-size: 20px;
+  color: #071ac6;
+  margin-top: 15px;
+}
+
+.member h4{
+  font-size: 16px;
+  color: #e50909;
+  margin-top: 5px;
+}
+
+.member p {
+  font-size: 14px;
+  color: #777;
+  margin-top: 15px
+}
+
+#toggleBtn {
+  margin-bottom: 10px;
+  padding: 4px 8px;
+  background-color: #d33;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#toggleBtn:hover {
+  background-color: #a00;
+}
+
+/*contact.html*/
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+  border-color: #d33;
+  box-shadow: 0 0 4px rgba(221,51,51,0.3);
+}
+
+.gender-group {
+  display: flex;
+  gap: 15px;
+}
+
+
+
+.gender-options {
+  display: flex;
+  gap: 25px;
+}
+
+
+
+.gender-options label {
+  font-weight: 500;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+#sendBtn {
+  background-color: #d33;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+#sendBtn:hover {
+  background-color: #a00;
+}
+
+
